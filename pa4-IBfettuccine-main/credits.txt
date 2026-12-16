@@ -1,0 +1,1 @@
+I used AI to figure out getcwd(), strtok(), and execp(). Didn't quite understand how they worked. I also used AI to debug the prompt. It worked in my laptop but was failing test cases.  
